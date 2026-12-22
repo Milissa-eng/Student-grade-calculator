@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grade Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Grade</h1>
+        <p>Grade Calculator</p>
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             ADD A SUBJECT
+        ========================== -->
+
+        <section>
+
+            <h2>Add a Subject</h2>
+
+            <div class="subject-form">
+
+                <div class="input-group">
+
+                    <label for="subjectName">
+                        Subject Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subjectName"
+                        placeholder="Enter a subject"
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="coefficient">
+                        Coefficient
+                    </label>
+
+                    <input
+                        type="number"
+                        id="coefficient"
+                        min="1"
+                        max="6"
+                    >
+
+                </div>
+
+
+                <!-- DW CHECKBOX -->
+
+                <div class="grade-checkbox">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            id="hasDW"
+                        >
+
+                        This subject has DW
+                    </label>
+
+                </div>
+
+
+                <!-- PW CHECKBOX -->
+
+                <div class="grade-checkbox">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            id="hasPW"
+                        >
+
+                        This subject has PW
+                    </label>
+
+                </div>
+
+
+                <button id="addSubjectButton">
+                    Add Subject
+                </button>
+
+            </div>
+
+        </section>
+
+        <select onchange="sortSubjects(this.value)">
+          <option value="">Sort subjects...</option>
+          <option value="az">A → Z</option>
+          <option value="za">Z → A</option>
+        </select>
+
+
+        <!-- =========================
+             SUBJECTS
+        ========================== -->
+
+        <section>
+
+            <h2>Subjects</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Subject</th>
+                        <th>Coefficient</th>
+                        <th>DW</th>
+                        <th>PW</th>
+                        <th>Actions</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="subjectsTable">
+                    <!-- JavaScript will add subjects here -->
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- =========================
+             GRADES
+        ========================== -->
+
+        <section>
+
+            <h2>Grades</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Subject</th>
+                        <th>Coefficient</th>
+                        <th>DW</th>
+                        <th>PW</th>
+                        <th>Exam</th>
+                        <th>Average</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="gradesTable">
+                    <!-- JavaScript will generate grades here -->
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- =========================
+             GENERAL AVERAGE
+        ========================== -->
+
+        <section class="average-section">
+
+            <button id="calculateButton">
+                Calculate General Average
+            </button>
+
+            <h2>General Average</h2>
+
+            <p id="generalAverage">-</p>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
+

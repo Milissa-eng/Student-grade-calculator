@@ -1,0 +1,266 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: 'Courier New', monospace;
+
+    background-color: beige;
+    color: brown;
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: saddlebrown;
+    color: beige;
+
+    padding: 30px;
+
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 12px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+section {
+    padding: 25px;
+    margin: 25px 0;
+
+    border-radius: 10px;
+
+    background-color: beige;
+}
+
+
+/* =========================
+   SUBJECT FORM
+========================= */
+
+.subject-form {
+    display: flex;
+
+    align-items: end;
+
+    gap: 15px;
+}
+
+.input-group {
+    flex: 1;
+}
+
+label {
+    display: block;
+
+    margin-bottom: 8px;
+}
+
+
+input[type="text"],
+input[type="number"] {
+
+    width: 100%;
+
+    margin-bottom: 15px;
+
+    padding: 10px;
+
+    border: 1px solid brown;
+
+    border-radius: 6px;
+
+    font-family: inherit;
+}
+
+
+/* =========================
+   CHECKBOXES
+========================= */
+
+.grade-checkbox {
+
+    margin-bottom: 15px;
+
+    white-space: nowrap;
+}
+
+.grade-checkbox label {
+
+    display: flex;
+
+    align-items: center;
+}
+
+input[type="checkbox"] {
+
+    margin-right: 7px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+
+    padding: 8px 15px;
+
+    background-color: bisque;
+
+    color: brown;
+
+    border: 1px solid brown;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-family: inherit;
+}
+
+button:hover {
+
+    background-color: white;
+}
+
+
+.subject-form button {
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   TABLES
+========================= */
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+th,
+td {
+
+    text-align: center;
+
+    padding: 12px;
+
+    border: 1px solid brown;
+}
+
+th {
+
+    background-color: antiquewhite;
+}
+
+
+/* =========================
+   GRADE INPUTS
+========================= */
+
+td input[type="number"] {
+
+    width: 80px;
+
+    margin: 0;
+
+    padding: 7px;
+
+    text-align: center;
+}
+
+
+/* =========================
+   GENERAL AVERAGE
+========================= */
+
+.average-section {
+
+    text-align: center;
+}
+
+
+#generalAverage {
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    margin-top: 15px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    body {
+
+        padding: 15px;
+    }
+
+
+    .subject-form {
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .grade-checkbox {
+
+        margin-bottom: 5px;
+    }
+
+
+    .subject-form button {
+
+        margin-bottom: 0;
+    }
+
+
+    table {
+
+        font-size: 14px;
+    }
+
+
+    th,
+    td {
+
+        padding: 8px;
+    }
+
+
+    td input[type="number"] {
+
+        width: 60px;
+    }
+}
+
