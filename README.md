@@ -6,14 +6,11 @@ Student Grade Calculator is a personal web development project that allows users
 
 ## 2/ Features
 
-- Add and delete students.
 - Add and delete subjects.
-- Edit student information and grades.
+- Edit grades.
 - Calculate subject averages.
-- Calculate general student averages.
-- Display student performance observations.
-- Calculate pass and fail percentages.
-- Sort students alphabetically (A–Z and Z–A).
+- Calculate general average.
+- Sort subjects alphabetically (A–Z and Z–A).
 
 ## 3/ Grade Calculation
 
